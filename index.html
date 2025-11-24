@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Data Form & Table</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    
+    <u><h2>PATIENT DETAILS</h2></u>
+
+    <form onsubmit="showPatientDetails(event)">
+        <div>
+            <label for="PId">Patient ID:</label>
+            <select id="PId" required>
+                <option value="P001">P001</option>
+                <option value="P002">P002</option>
+                <option value="P003">P003</option>
+                <option value="P004">P004</option>
+                <option value="P005">P005</option>
+            </select>
+            
+        </div>
+
+        <br>
+
+        <div> 
+            <label for="PName">Patient Name:</label>
+            <input type="text" id="PName" required placeholder="eg.Muhusa Alvin">
+        </div>
+
+        <br>
+
+        <div> 
+            <label for="PAge">Patient Age:</label>
+            <input type="number" id="PAge" required min="0" max="99" value="1">
+        </div>
+        
+        <br>
+
+        <div> 
+            <label for="PGender">Gender:</label>
+            <label for="Male">Male.</label>
+            <input type="radio"  id="Male" required name="Gender" value="Male">
+            <label for="Female">Female.</label>
+            <input type="radio"  id="Female" required name="Gender" value="Female">
+            <label for="Others">Others</label>
+            <input type="radio"  id="Others" required name="Gender" value="Others">
+            
+        </div>
+        
+        <br>
+
+        <div> 
+            <label for="PWard">Patient's Ward:</label>
+            <select id="PWard" required>
+                <option value="Maternity">Maternity</option>
+                <option value="Surgical">Surgical</option>
+                <option value="Medical">Medical</option>
+                <option value="Paediatric">Paediatric</option>
+                <option value="ICU">ICU</option>
+            </select>
+        </div>
+        
+        <br>
+        <button type="submit" id="submit">SUBMIT</button>
+
+    </form>
+
+    <br>
+
+   <table id="patientTable" border="1">
+  <thead>
+    <tr>
+      <th>Patient ID</th>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Gender</th>
+      <th>Ward</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+  </tbody>
+</table>
+
+
+    <p id="p1">
+
+    </p>
+    
+    
+</body>
+</html>
